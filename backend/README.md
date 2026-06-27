@@ -19,65 +19,7 @@ For a team project, the **backend should also have a structured development plan
 
 ---
 
-# Folder Structure
 
-```text
-src/
-
-GrainConnect.Api
-│
-├── Endpoints
-│   ├── AuthEndpoints.cs
-│   ├── FarmerEndpoints.cs
-│   ├── BuyerEndpoints.cs
-│   ├── ListingEndpoints.cs
-│   ├── AuctionEndpoints.cs
-│   ├── BidEndpoints.cs
-│   ├── WarehouseEndpoints.cs
-│   ├── ContractEndpoints.cs
-│   ├── InvoiceEndpoints.cs
-│   ├── PaymentEndpoints.cs
-│   ├── ReportEndpoints.cs
-│   └── AdminEndpoints.cs
-│
-├── Middleware
-│
-├── Extensions
-│
-├── SignalR
-│
-└── Program.cs
-
-GrainConnect.Application
-
-├── Services
-├── Interfaces
-├── DTOs
-├── Validators
-├── Exceptions
-└── Mapping
-
-GrainConnect.Domain
-
-├── Entities
-├── Enums
-├── Common
-└── Interfaces
-
-GrainConnect.Infrastructure
-
-├── Data
-├── Configurations
-├── Repositories
-├── Identity
-├── Email
-├── Pdf
-└── Storage
-
-GrainConnect.Tests
-```
-
----
 
 # Backend Development Order
 
